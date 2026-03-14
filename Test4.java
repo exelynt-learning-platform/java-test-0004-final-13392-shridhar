@@ -15,9 +15,7 @@ public class Test4 {
                 System.out.print(num + " ");
             }
 
-            if(r < size - 1){
-                System.out.println();
-            }
+            System.out.println();
         }
     }
 }
